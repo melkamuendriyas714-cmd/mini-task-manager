@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="heading">My Daily Tasks</h1>
+
+        <button id="themeBtn" onclick="changeTheme()">
+            Change Theme
+        </button>
+
+        <div class="input-area">
+            <input type="text" id="taskInput"
+                   placeholder="Enter your task">
+
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="style.js"></script>
+</body>
+</html>
